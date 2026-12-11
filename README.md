@@ -43,9 +43,9 @@ QA engineer and software engineer focused on **AI products** — 3+ years across
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **[FrameCoach](https://github.com/JeetBangoria/FrameCoach)** | Native Android camera with 14 manual composition guides and an experimental on-device Gemini Nano composition coach — inference runs on-device, no cloud upload of camera images | Kotlin · Jetpack Compose · CameraX · ML Kit · Gemini Nano |
-| **[fitwhoop](https://github.com/JeetBangoria/fitwhoop)** | Native Android health dashboard powered by Health Connect | Kotlin · Jetpack Compose · Health Connect |
-| **[apollo-playwright-automation](https://github.com/JeetBangoria/apollo-playwright-automation)** | Playwright automation suite validating web UI charts (pie & bar) and API data against fixtures, built on Page Object Model with reusable utilities | TypeScript · Playwright · POM |
+| **[playwright-typescript-framework](https://github.com/JeetBangoria/playwright-typescript-framework)** | Playwright + TypeScript test framework: UI and API tests against public demo apps, CI on every push, published HTML report | TypeScript · Playwright · GitHub Actions |
+| **[restful-booker-api-tests](https://github.com/JeetBangoria/restful-booker-api-tests)** | API test automation suite against the RESTful Booker public API, with data-driven tests, schema validation and CI | Java · RestAssured · TestNG |
+| **[ai-agent-eval-harness](https://github.com/JeetBangoria/ai-agent-eval-harness)** | Harness for evaluating AI coding agents: coding tasks with hidden tiered tests, a weighted scoring rubric, and failure-mode reports | Python · LLM evaluation |
 | **[protfolio](https://github.com/JeetBangoria/protfolio)** | My portfolio site — live at [jeetbangoria.github.io/protfolio](https://jeetbangoria.github.io/protfolio/) | HTML · CSS · JavaScript · GitHub Pages |
 
 ---
