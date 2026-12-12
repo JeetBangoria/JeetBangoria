@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Jeet%20Bangoria&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36" width="100%" />
 
 <a href="https://github.com/JeetBangoria">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=QA+Engineer+for+AI+Products;SDET+%C2%B7+Playwright+%C2%B7+MCP+%C2%B7+LLM-powered+test+tooling;Software+Engineer+%E2%80%94+Java+%C2%B7+Python+%C2%B7+TypeScript;3%2B+years+across+AI+agents%2C+SaaS+%26+IoT" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=QA+Engineer+for+AI+Products;SDET+%C2%B7+Playwright+%C2%B7+MCP+%C2%B7+LLM-powered+test+tooling;Software+Engineer+%E2%80%94+Java+%C2%B7+Python+%C2%B7+TypeScript;4%2B+years+across+AI+agents%2C+SaaS+%26+IoT" alt="Typing SVG" />
 </a>
 
 <p>
@@ -19,23 +19,34 @@
 
 ## About Me
 
-QA engineer and software engineer focused on **AI products** — 3+ years across AI agents, SaaS and IoT. I build the quality systems around autonomous software: test automation, agent benchmarking, self-healing frameworks and LLM-powered tooling.
+QA engineer and software engineer focused on **AI products** — 4+ years across AI agents, SaaS and IoT. I build the quality systems around autonomous software: test automation, agent benchmarking, self-healing frameworks and LLM-powered tooling.
 
-- Currently at **Cognition AI**, owning end-to-end quality for autonomous AI coding agents — cloud agents, desktop app, CLI, bots and automations
-- Previously **Apollo.io** (AI-driven test generation with Claude Skills + MCP), **Enphase Energy** (IoT test automation at scale) and **Samsung R&D**
+- Currently own end-to-end quality for autonomous AI coding agents — cloud agents, desktop app, CLI, bots and automations
 - I care about how AI agents fail: long multi-step tasks, tool use, error recovery, permissions and ambiguous instructions — beyond pass/fail checks
 - B.Tech in Computer Science & Engineering, Vellore Institute of Technology (8.7/10)
 
 ---
 
-## Experience
+## What I've Worked On
 
-| Role | Company | Period | Highlights |
-| :--- | :--- | :--- | :--- |
-| **QA Engineer** | Cognition AI | Jun 2026 – Present | E2E testing of AI coding agents (cloud, desktop, CLI, bots, automations). Designed an agent-led QA loop: nightly automated regression + AI bots running exploratory testing. 140+ bugs found pre-release (18 critical/blocking); regression coverage grown 120 → 370+ cases; manual regression time cut 60%. Benchmarked AI coding agents for task success, reliability and failure modes. |
-| **Software Engineer 2 (SDET)** | Apollo.io | Aug 2025 – May 2026 | Built an AI-driven test generation engine with Claude Skills + MCP (Figma, Jira, Notion, Slack), turning PRDs and designs into test cases — ~90 min of manual effort saved per feature. Architected an LLM-based code review assistant enforcing Playwright best practices, cutting Time-to-Merge by 40%. |
-| **Associate Software Engineer (SDET)** | Enphase Energy | Jan 2023 – Jul 2025 | Selenium/Appium/Java automation frameworks with 90%+ coverage across 3 major projects. Regression execution time down 55% with JMeter, Datadog and parallel runs. Jenkins + GitHub Actions CI/CD with zero critical defects post v23.1. |
-| **Software Engineer Intern** | Samsung R&D | Nov 2021 – Jul 2022 | Automated DD-path graph generation for exhaustive structured test cases; GTest unit testing integrated into CI. |
+**AI quality engineering**
+
+- Designed an agent-led QA loop for AI coding agents: scheduled automations run nightly regression suites while AI bots run exploratory testing, and verified findings feed the regression repo — 140+ bugs caught before release, 18 critical or release-blocking
+- Grew regression coverage from 120 to 370+ test cases (Playwright + TypeScript for web, Playwright-Electron for desktop) and cut manual regression time by 60%
+- Built an AI-driven test generation engine with Claude Skills + MCP (Figma, Jira, Notion, Slack) that turns PRDs and designs into test cases — ~90 minutes of manual effort saved per feature
+- Architected an LLM-based code review assistant enforcing Playwright best practices on automation PRs — 40% faster Time-to-Merge
+- Benchmarked AI coding agents on task success, reliability, UX and failure modes; defined QA guardrails — humans approve new regression tests, automated pass/fail gates decide releases
+
+**Automation, performance & infrastructure**
+
+- Built web & mobile test automation frameworks (Selenium, Appium, Java) reaching 90%+ coverage across 3 major projects
+- Cut regression execution time by 55% (45 → 20 min) with JMeter API load testing, Datadog monitoring and parallel execution
+- Shipped CI/CD pipelines with Jenkins and GitHub Actions — zero critical defects across releases
+- Built a real-time production health dashboard (FastAPI, MySQL, AWS CloudWatch) — incident response time down 40%
+- Built an AWS IoT → Kafka streaming pipeline with Protobuf decoding and Redis Lua stream processing for minute-aligned time-series aggregation
+- Migrated static Jenkins agents to ephemeral Docker-based agents on AWS EC2 — 48% infrastructure cost savings
+- Built a self-healing automation framework with AI-based XPath predictions — flaky test failures down 60%
+- Developed a real-time test reporting dashboard consolidating Selenium, JMeter and CI/CD results with Datadog-based alerting — debugging time down 40%
 
 ---
 
